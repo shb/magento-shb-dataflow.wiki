@@ -23,3 +23,6 @@ Even simple column mapping sucks big time in Magento, so it need to be rewritten
 
 ### Routing
 - Take full advantage of dataflow action `to` and `from` attributes to define different pipelines inside a dataflow profile. This leads to issues managing batch rows (e.g. a profile may need more then one batch)
+
+### Visual editor
+- Create a futuristic visual editor in adminhtml for advanced profiles
