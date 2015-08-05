@@ -1,6 +1,7 @@
 Magento advanced dataflow
 ===
-Quick reference
+
+Reference
 ---
 
 Module's namepsace: `shb_dataflow`
@@ -17,3 +18,9 @@ Module's namepsace: `shb_dataflow`
 
 ### Enhancements
 - `convert_profile_collection` rewrites `dataflow/convert_profile_collection` Generic map variables
+
+[[Examples]]
+---
+
+[[Planned Features|Planned-features]]
+---
