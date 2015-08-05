@@ -1,1 +1,1 @@
-[[Reference|Home]] - [[Examples]] - [[Planned Features|Planned-feaures]]
+[[Reference|Home]] - [[Examples]] - [[Planned Features|Planned-features]]
